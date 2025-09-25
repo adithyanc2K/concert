@@ -1,0 +1,35 @@
+#mainbody ,#signup ,#login ,#concerts ,#singleconcert,#about,#contact,#profile,#settings,#changepassword,#book{
+ 
+  margin-top: 8rem;
+ 
+}*{
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color:white
+}#body{
+     background: linear-gradient(to bottom, #000000 0%, #000000 100%);
+}#header{
+
+  width: 100%;
+  
+}
+.glow-text {
+  color: #0080ff; /* neon green */
+  text-shadow: 0 0 5px #0080ff,
+               0 0 10px #0080ff,
+               0 0 20px #0080ff,
+               0 0 40px #0080ff;
+}#img{
+   background: linear-gradient(to bottom, #003366 0%, #000000 100%);
+}#card{
+   background: linear-gradient(to bottom, #003300 0%, #009933 100%);
+}
+
+#tickets{
+  height:"1300px"
+}
+#concertimg:hover{
+  
+  transform: scale(1.2); 
+  transition: transform 0.5s ease-in-out; 
+  
+}
